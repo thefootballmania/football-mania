@@ -1,0 +1,287 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Football Mania — practical football gear guides for players in India."><meta name="theme-color" content="#07110d"><title>Football Mania | Know Your Gear</title><style>
+:root{--bg:#07110d;--panel:#101f18;--panel2:#15291f;--lime:#c9f45a;--text:#f4f7f2;--muted:#aab8ae;--line:#293d31;--glow:rgba(201,244,90,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:radial-gradient(ellipse at 80% -10%,#193624 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:20;background:rgba(7,17,13,.88);border-bottom:1px solid rgba(170,184,174,.15);backdrop-filter:blur(18px)}
+.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:950;font-size:20px;letter-spacing:-.8px;color:var(--text);text-decoration:none;white-space:nowrap}.logo span{color:var(--lime)}
+nav{display:flex;gap:5px;align-items:center;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:700;padding:8px 11px;border-radius:9px;transition:.2s}nav a:hover,nav a.active{color:var(--lime);background:rgba(201,244,90,.1)}
+main{max-width:1160px;margin:auto;padding:42px 22px 65px}.kicker{color:var(--lime);font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(39px,6vw,68px);letter-spacing:-2.7px;line-height:1.02;margin:12px 0 16px}h2{font-size:clamp(25px,3vw,34px);letter-spacing:-1.1px;margin:8px 0 20px}h3{margin:8px 0;font-size:19px}
+.lead{color:var(--muted);font-size:16px;line-height:1.75;max-width:690px}
+.hero{padding:24px 0 52px;display:grid;grid-template-columns:1.12fr .88fr;gap:38px;align-items:center}
+.hero-art{position:relative;overflow:hidden;min-height:300px;border:1px solid rgba(201,244,90,.2);border-radius:28px;background:radial-gradient(circle at 50% 45%,#355b35 0,#1a3525 38%,#0d1b13 75%);display:grid;place-items:center;box-shadow:0 22px 70px rgba(0,0,0,.25)}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(201,244,90,.2);border-radius:50%;width:240px;height:240px;animation:orbit 18s linear infinite}.hero-art:after{width:330px;height:330px;animation-direction:reverse;opacity:.55}
+.hero-ball{font-size:clamp(100px,14vw,160px);filter:drop-shadow(0 22px 18px rgba(0,0,0,.38));z-index:1;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(5deg)}}@keyframes orbit{to{transform:rotate(360deg)}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:block;background:linear-gradient(145deg,rgba(21,41,31,.96),rgba(13,29,21,.96));border:1px solid var(--line);border-radius:18px;padding:21px;transition:transform .25s,border-color .25s,box-shadow .25s}
+a.card{text-decoration:none;color:inherit}.card:hover{transform:translateY(-5px);border-color:rgba(201,244,90,.55);box-shadow:0 18px 36px rgba(0,0,0,.2),0 0 28px var(--glow)}
+.card p,.muted{color:var(--muted);font-size:14px;line-height:1.7}.card-icon{font-size:36px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:11px;background:var(--lime);color:#10190e;font-weight:850;text-decoration:none;border:1px solid var(--lime);transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px var(--glow)}
+.pill{display:inline-block;padding:6px 10px;border-radius:30px;background:rgba(201,244,90,.1);color:var(--lime);font-size:10px;font-weight:850;letter-spacing:.4px}
+.note{padding:17px 19px;background:rgba(21,41,31,.75);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:13px;color:var(--muted);line-height:1.7;margin:22px 0}
+.content-section{padding:42px 0 26px;border-top:1px solid rgba(170,184,174,.14);scroll-margin-top:85px}
+.section-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.section-index{font-size:11px;color:var(--lime);font-weight:850;letter-spacing:1.7px;text-transform:uppercase}.back-top{font-size:12px;color:var(--muted);text-decoration:none}.back-top:hover{color:var(--lime)}
+.item{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.item-icon{width:72px;height:72px;border-radius:16px;background:linear-gradient(145deg,#1d3828,#102218);border:1px solid var(--line);display:grid;place-items:center;font-size:32px}
+.item p{margin:5px 0;color:var(--muted);font-size:14px;line-height:1.7}.price{color:var(--lime);font-weight:850}.source{font-size:12px;color:var(--muted)}
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 28px}.spec{background:rgba(16,31,24,.8);border:1px solid var(--line);border-radius:14px;padding:16px}.spec strong{display:block;color:var(--lime);margin-bottom:5px}.spec span{font-size:13px;color:var(--muted);line-height:1.6}
+.quote-section{max-width:1000px;margin:35px auto 15px;padding:45px 28px;text-align:center;border:1px solid rgba(201,244,90,.22);border-radius:24px;background:radial-gradient(ellipse at 50% 0%,rgba(201,244,90,.12),transparent 60%),linear-gradient(145deg,#13291d,#0d1a13)}
+.quote-mark{font-family:Georgia,serif;color:var(--lime);font-size:65px;line-height:.8}.quote-section blockquote{max-width:780px;margin:10px auto 14px;font-size:clamp(22px,3.3vw,36px);line-height:1.35;font-weight:850;letter-spacing:-.8px}.quote-section p{color:var(--muted);margin:0 auto 17px}.quote-credit{font-size:10px;letter-spacing:2px;color:var(--lime);font-weight:850}
+footer{border-top:1px solid rgba(170,184,174,.15);padding:28px 20px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:24px}.hero-art{min-height:250px}}
+@media(max-width:620px){.nav{align-items:flex-start;flex-direction:column;padding:11px 16px;gap:6px}nav{gap:1px}nav a{font-size:12px;padding:7px 9px}main{padding:27px 16px 50px}.hero{grid-template-columns:1fr;padding:18px 0 38px}.hero-art{min-height:210px}.grid,.spec-grid{grid-template-columns:1fr}.item{grid-template-columns:56px 1fr;gap:12px}.item-icon{width:56px;height:56px;font-size:27px}h1{letter-spacing:-1.8px}.quote-section{padding:35px 18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.product-thumb{width:76px;height:76px;flex:0 0 76px;border-radius:15px;border:1px solid var(--line);background:linear-gradient(145deg,#203d2b,#102218);display:grid;place-items:center;font-size:38px}
+.product-row{display:flex;gap:15px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line)}
+.product-row p{margin:5px 0;color:var(--muted);font-size:14px;line-height:1.7}
+.product-row h3{margin:2px 0}
+.view-panel[hidden]{display:none!important}.view-back{margin-left:auto;color:var(--lime)!important}
+</style></head><body id="top"><header><div class="nav"><a class="logo" href="#top">⚽ FOOTBALL <span>MANIA</span></a>
+<nav aria-label="Main navigation"><a href="#top">Home</a><a href="#balls">Balls</a><a href="#boots">Boots</a><a href="#shin-guards">Shin guards</a><a href="#goalkeeper-gloves">Gloves</a><a href="#apparel">Apparel</a><a href="#accessories">Accessories</a><a href="#playstyles">Playstyles</a></nav></div></header><main><div class="hero"><div><div class="kicker">A practical football gear guide</div><h1>Football starts<br><span style="color:var(--lime)">with the right gear.</span></h1><p class="lead">Straightforward guides to football equipment, popular models and realistic India price ranges. Compare the basics, understand the labels and choose gear that suits your pitch.</p><a class="btn" href="#boots">Explore football boots →</a></div><div class="hero-art"><div class="hero-ball">⚽</div></div></div>
+<div class="kicker">Explore the library</div><h2>Find what you need</h2>
+<div class="grid">
+<a class="card" href="#balls" style="text-decoration:none;color:inherit"><div class="card-icon">⚽</div><h3>Football balls</h3><p>Construction types, ball sizes, popular models and approximate prices.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#boots" style="text-decoration:none;color:inherit"><div class="card-icon">👟</div><h3>Football boots</h3><p>Premium, mid-range and budget picks from major brands.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#shin-guards" style="text-decoration:none;color:inherit"><div class="card-icon">🦵</div><h3>Shin guards</h3><p>Types, fit and simple buying tips.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#goalkeeper-gloves" style="text-decoration:none;color:inherit"><div class="card-icon">🧤</div><h3>Goalkeeper gloves</h3><p>Glove cuts, latex, fit, finger protection and care.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#apparel" style="text-decoration:none;color:inherit"><div class="card-icon">👕</div><h3>Football apparel</h3><p>Jerseys, shorts, socks and base layers.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#accessories" style="text-decoration:none;color:inherit"><div class="card-icon">🎒</div><h3>Training accessories</h3><p>Cones, bibs, pumps, bags, bottles and essentials.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#playstyles" style="text-decoration:none;color:inherit"><div class="card-icon">🎯</div><h3>Playing styles</h3><p>Speed, control, power, playmaking and defensive roles.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#goalkeeper-gloves" style="text-decoration:none;color:inherit"><div class="card-icon">🧤</div><h3>Goalkeeper gloves</h3><p>Explore glove cuts, latex, grip and finger protection.</p><span class="pill">Explore more →</span></a>
+<a class="card" href="#accessories" style="text-decoration:none;color:inherit"><div class="card-icon">🎒</div><h3>Training accessories</h3><p>Explore cones, bibs, pumps, bags and more.</p><span class="pill">Explore more →</span></a>
+</div>
+<div class="section-head"><div class="kicker">Start smart</div><h2>Three things to check before buying</h2></div>
+<div class="spec-grid">
+<div class="spec"><strong>01 · Playing surface</strong><span>Natural grass, artificial turf and indoor courts need different soles. Match your boots to the pitch you actually play on.</span></div>
+<div class="spec"><strong>02 · Fit comes first</strong><span>Boots should feel secure without painful pressure. Check the size chart and try them with your usual football socks.</span></div>
+<div class="spec"><strong>03 · Buy for your level</strong><span>A costly model is not automatically better for every player. Comfort, durability and the right surface matter more.</span></div>
+</div>
+<div class="note">Prices on this site are indicative India-market estimates. Offers, sizes, sellers and model versions can change the final price. Always confirm the exact product details before buying.</div><section id="balls" class="content-section"><div class="section-top"><span class="section-index">01 · Equipment guide</span><a class="back-top" href="#top">↑ Back to top</a></div><div class="kicker">Equipment guide / 01</div><h1>Football balls</h1><p class="lead">Quick guide to how balls are made, what the outer material means, and a few popular options.</p>
+<h2>Construction types</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">⚽</div><h3>Rubber-moulded</h3><p>Durable, usually budget-friendly. Often chosen for recreational or hard-ground use; check the model’s surface recommendation.</p></div>
+<div class="card"><div class="card-icon">🧵</div><h3>Machine-stitched</h3><p>Panels joined by machine stitching. Common in training and entry-level balls.</p></div>
+<div class="card"><div class="card-icon">🪡</div><h3>Hand-stitched</h3><p>Panels sewn by hand. Quality depends on workmanship and materials.</p></div>
+<div class="card"><div class="card-icon">♨️</div><h3>Thermally bonded</h3><p>Panels joined using heat. Often seamless-looking and used in premium match balls.</p></div>
+<div class="card"><div class="card-icon">🔗</div><h3>Hybrid</h3><p>Combines stitching and bonding methods. Exact construction varies by model.</p></div>
+</div>
+<h2 style="margin-top:32px">Outer materials</h2><div class="grid">
+<div class="card"><h3>PVC</h3><p>Usually economical and firmer in feel.</p></div><div class="card"><h3>PU</h3><p>Often softer touch; common in better-quality balls.</p></div><div class="card"><h3>TPU</h3><p>Thermoplastic outer material used across several price levels.</p></div>
+</div>
+<h2 style="margin-top:32px">Popular ball picks</h2>
+<div class="item"><div class="item-icon">⚽</div><div><h3>NIVIA Air Strike</h3><p>Entry-level budget option. Basic recreational/practice use; not a premium match ball.</p><div class="price">Approx. ₹500–₹700*</div></div></div>
+<div class="item"><div class="item-icon">⚽</div><div><h3>NIVIA Storm</h3><p>Rubber-moulded hard-ground style ball. Better suited to rougher outdoor practice than a soft premium match feel.</p><div class="price">Approx. ₹500–₹800*</div></div></div>
+<div class="item"><div class="item-icon">⚽</div><div><h3>NIVIA Dominator 3.0</h3><p>Thermobonded construction; marketed with FIFA Basic-level certification. A value-focused match-style option.</p><div class="price">Approx. ₹1,500–₹1,900*</div></div></div>
+<div class="item"><div class="item-icon">⚽</div><div><h3>adidas Trionda Training ⚽</h3><p>Training version; don't confuse it with premium match-ball versions.</p><div class="price">Approx. ₹2,000–₹3,000*</div></div></div>
+<p class="source">*Indicative budget ranges. Check exact model specifications and certification marks before purchase.</p></section><section id="boots" class="content-section"><div class="section-top"><span class="section-index">02 · Equipment guide</span><a class="back-top" href="#top">↑ Back to top</a></div><div class="kicker">Equipment guide / 02</div><h1>Football boots</h1><p class="lead">Boots grouped by budget and playing level. Prices are approximate India-market ranges; sale prices and sizes can vary.</p>
+<div class="note"><b>First: choose the right sole.</b> FG = natural firm grass · AG = artificial grass · SG = soft/wet grass · TF = short-pile turf · IC/IN = indoor court · MG = multi-ground (only where the maker says so). Don't use long FG studs on hard artificial turf.</div>
+<h2>Premium range</h2>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">adidas · Speed</span><h3>F50 Elite / F50 League</h3><p>Lightweight speed-focused line; F50 League is the more affordable tier.</p><div class="price">Approx. ₹5,000–₹28,000</div> <a href="https://www.adidas.co.in/football_boots" target="_blank" rel="noopener">adidas official range ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">adidas · Control</span><h3>Predator Elite / League</h3><p>Grip-textured upper and control-focused feel; Elite is top tier, League is mid-tier.</p><div class="price">Approx. ₹4,500–₹28,000</div> <a href="https://www.adidas.co.in/football_boots" target="_blank" rel="noopener">adidas official range ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">adidas · Touch</span><h3>Copa Pure Elite / League</h3><p>Comfort and close-ball-touch focused family; check the specific upper material on each version.</p><div class="price">Approx. ₹4,500–₹25,000</div> <a href="https://www.adidas.co.in/football_boots" target="_blank" rel="noopener">adidas official range ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">PUMA · Speed</span><h3>ULTRA Ultimate / Match</h3><p>Lightweight speed line; Match is the lower-cost tier.</p><div class="price">Approx. ₹6,000–₹20,000</div> <a href="https://in.puma.com/in/en/mens/mens-shoes/mens-shoes-football" target="_blank" rel="noopener">PUMA official range ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">PUMA · Agility</span><h3>FUTURE Ultimate / Match</h3><p>Flexible fit and agility-focused design; choose the tier that suits your budget.</p><div class="price">Approx. ₹6,000–₹18,000</div> <a href="https://in.puma.com/in/en/mens/mens-shoes/mens-shoes-football" target="_blank" rel="noopener">PUMA official range ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">PUMA · Touch</span><h3>KING Ultimate / Match</h3><p>Comfort and touch-oriented line; available in different price tiers.</p><div class="price">Approx. ₹5,500–₹18,000</div> <a href="https://in.puma.com/in/en/mens/mens-shoes/mens-shoes-football" target="_blank" rel="noopener">PUMA official range ↗</a></div></div>
+<h2 style="margin-top:32px">Mid-range</h2>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">NIVIA</span><h3>Ashtang 3.0 Stud / Turf</h3><p>One of NIVIA's higher mid-range options; choose stud or turf version according to surface.</p><div class="price">Approx. ₹2,200–₹2,700</div> <a href="https://www.niviasports.com/collections/football-shoes" target="_blank" rel="noopener">NIVIA football shoes ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">NIVIA</span><h3>Nitro / Dagger</h3><p>More feature-rich than the entry Carbonite line; compare fit and outsole before choosing.</p><div class="price">Approx. ₹1,500–₹2,300</div> <a href="https://www.niviasports.com/collections/football-footwear" target="_blank" rel="noopener">NIVIA official footwear ↗</a></div></div>
+<h2 style="margin-top:32px">Budget range</h2>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">NIVIA</span><h3>Carbonite 8.0 / Carbonite 8.0 Pro</h3><p>Entry-level budget boots; practical starter option. Don't expect premium-level materials.</p><div class="price">Approx. ₹950–₹1,200</div> <a href="https://www.niviasports.com/collections/football-shoes" target="_blank" rel="noopener">NIVIA official shoes ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">NIVIA</span><h3>Encounter 12 MG</h3><p>Budget MG stud option. Confirm your pitch type and exact MG suitability on the product label.</p><div class="price">Approx. ₹1,100–₹1,300</div> <a href="https://www.niviasports.com/collections/football-shoes" target="_blank" rel="noopener">NIVIA official shoes ↗</a></div></div>
+<div class="item"><div class="item-icon">👟</div><div><span class="pill">NIVIA</span><h3>Safari 2.0 / Encounter Retro</h3><p>Affordable entry options; check stud or turf variant before buying.</p><div class="price">Approx. ₹1,200–₹2,000</div> <a href="https://www.niviasports.com/collections/football-shoes" target="_blank" rel="noopener">NIVIA official shoes ↗</a></div></div>
+<div class="note"><b>Model note:</b> You mentioned Encounter 11 Pro MG. I couldn't verify a current official listing for that exact model, so I've used the currently listed Encounter 12 MG instead of guessing its specs or price.</div></section><section id="shin-guards" class="content-section"><div class="section-top"><span class="section-index">03 · Protection guide</span><a class="back-top" href="#top">↑ Back to top</a></div><div class="kicker">Protection guide / 03</div><h1>Shin guards</h1><p class="lead">Small piece of gear, important protection. Keep it simple: correct size, secure fit and enough coverage.</p>
+<div class="grid">
+<div class="card"><div class="card-icon">🦵</div><h3>Slip-in guards</h3><p>Lightweight shell slides under socks; often paired with a separate sleeve or tape.</p></div>
+<div class="card"><div class="card-icon">🧦</div><h3>Guard + sleeve</h3><p>Sleeve holds the guard in place; useful if you dislike straps.</p></div>
+<div class="card"><div class="card-icon">🥅</div><h3>Ankle-guard style</h3><p>Includes extra ankle coverage; can feel bulkier but offers more coverage.</p></div>
+</div>
+<h2 style="margin-top:32px">Popular shin guard styles</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">🛡️</div><h3>Hard-shell guards</h3><p>Rigid outer shell with a softer inner layer. A common choice for regular football because it spreads impact across the guard.</p></div>
+<div class="card"><div class="card-icon">🧽</div><h3>Foam / flexible guards</h3><p>Light and flexible, often comfortable for casual play. Check that they provide suitable protection and stay in place.</p></div>
+<div class="card"><div class="card-icon">🧦</div><h3>Sleeve-held guards</h3><p>A separate sleeve keeps the guard in position. Useful if you prefer a clean fit without straps.</p></div>
+<div class="card"><div class="card-icon">🥅</div><h3>Ankle-protection guards</h3><p>Include extra ankle padding or protection. They offer more coverage but can feel bulkier.</p></div>
+</div>
+<h2 style="margin-top:32px">Materials & parts</h2>
+<div class="spec-grid">
+<div class="spec"><strong>Outer shell</strong><span>Usually plastic such as PP or a similar impact-resistant material. Helps spread contact force.</span></div>
+<div class="spec"><strong>Inner padding</strong><span>Foam or soft lining improves comfort and helps the guard sit against the leg.</span></div>
+<div class="spec"><strong>Straps / sleeve</strong><span>Hold the guard in place. A guard that slides around is not a good fit.</span></div>
+</div>
+<h2 style="margin-top:32px">NIVIA examples</h2>
+<div class="item"><div class="item-icon">🛡️</div><div><h3>Performance Shin Guard</h3><p>Basic hard-shell protection for regular practice.</p><div class="price">Approx. ₹160</div><a href="https://www.niviasports.com/collections/football-shin-guards" target="_blank" rel="noopener">NIVIA shin guards ↗</a></div></div>
+<div class="item"><div class="item-icon">🛡️</div><div><h3>Airstrike Shin Guard</h3><p>Lightweight everyday option with a hard-shell insert.</p><div class="price">Approx. ₹115</div><a href="https://www.niviasports.com/collections/football-shin-guards" target="_blank" rel="noopener">NIVIA shin guards ↗</a></div></div>
+<div class="item"><div class="item-icon">🛡️</div><div><h3>Club Classic / Classic with Sleeve</h3><p>Simple guard options; the sleeve version helps keep the guard positioned.</p><div class="price">Approx. ₹190–₹260</div><a href="https://www.niviasports.com/collections/football-shin-guards" target="_blank" rel="noopener">NIVIA shin guards ↗</a></div></div>
+<h2 style="margin-top:32px">How to choose the right size</h2>
+<div class="spec-grid">
+<div class="spec"><strong>Measure first</strong><span>Use the brand's size chart and measure from just below the knee to the ankle area as instructed.</span></div>
+<div class="spec"><strong>Check coverage</strong><span>The guard should cover most of the shin without pressing into the knee or ankle.</span></div>
+<div class="spec"><strong>Test movement</strong><span>Walk, jog and change direction. It should stay put without pinching or slipping.</span></div>
+</div>
+<div class="note"><b>Beginner buying checklist:</b> Choose a recognised size, enough shin coverage, comfortable padding and a secure sleeve or strap. Wear guards under your socks during play. Clean after use, air-dry fully and replace cracked or badly damaged guards. Never choose only by age or by the lowest price.</div>
+<p class="source">Prices are indicative examples and may change by seller, size and offer. Check the current product listing and size chart before buying.</p></section>
+<section id="goalkeeper-gloves" class="content-section">
+<div class="section-top"><span class="section-index">04 · Goalkeeper equipment</span><a class="back-top" href="#top">↑ Back to top</a></div>
+<div class="kicker">Goalkeeper guide / 04</div><h1>Goalkeeper gloves</h1>
+<p class="lead">A goalkeeper glove is built around four things: palm grip, fit, comfort and protection. The best choice depends on your level, playing surface and how often you train.</p>
+<div class="grid">
+<div class="card"><div class="card-icon">🧤</div><h3>Flat cut</h3><p>Traditional, roomier finger shape with stitched seams. A familiar and often budget-friendly construction.</p></div>
+<div class="card"><div class="card-icon">🧤</div><h3>Roll finger</h3><p>Latex wraps around the fingers for a close contact feel and a larger latex contact area.</p></div>
+<div class="card"><div class="card-icon">🧤</div><h3>Negative cut</h3><p>Seams sit inside the glove, creating a snug fit. It may feel tight for keepers who prefer extra room.</p></div>
+<div class="card"><div class="card-icon">🧤</div><h3>Hybrid cut</h3><p>Combines features from different cuts. The exact feel depends on the glove's design.</p></div>
+</div>
+<h2 style="margin-top:30px">Palm latex, grip and durability</h2>
+<div class="spec-grid">
+<div class="spec"><strong>Soft / match latex</strong><span>Usually prioritises grip and feel, but can wear faster, especially on rough or abrasive surfaces.</span></div>
+<div class="spec"><strong>Training latex</strong><span>Often designed to balance grip with durability for repeated practice. Grip may be lower than premium match palms.</span></div>
+<div class="spec"><strong>Hard-ground use</strong><span>Rough surfaces can wear palms quickly. Choose a glove intended for your surface and avoid unnecessary contact with rough ground.</span></div>
+</div>
+<h2 style="margin-top:30px">Finger protection and wrist closure</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">🛡️</div><h3>Finger spines</h3><p>Some gloves include removable or fixed support elements. They are optional; they do not prevent every finger injury and should never replace safe technique.</p></div>
+<div class="card"><div class="card-icon">↔️</div><h3>Wrist strap</h3><p>Elastic, hook-and-loop or bandage-style closures help adjust the wrist fit. It should feel secure, not painfully tight.</p></div>
+<div class="card"><div class="card-icon">📏</div><h3>Glove sizing</h3><p>Use the specific brand's size chart. Measure your hand as instructed and check finger length and palm width; sizing differs between brands.</p></div>
+</div>
+<h2 style="margin-top:30px">Brands and India price guide</h2>
+<p class="muted">Brands commonly found in the market include adidas, PUMA, Nike, Uhlsport, Rinat, NIVIA and Kipsta/Decathlon. Model availability changes, so compare the current palm material and size chart rather than relying on the brand name alone.</p>
+<div class="item"><div class="item-icon">🧤</div><div><h3>Entry-level / beginner gloves</h3><p>For learning the basics and occasional practice. Check stitching, palm condition and wrist closure.</p><div class="price">Indicative range: ₹500–₹1,200</div></div></div>
+<div class="item"><div class="item-icon">🧤</div><div><h3>Mid-range training gloves</h3><p>More choice in cuts, palm compounds and fit. A sensible range for regular training if the glove suits your surface.</p><div class="price">Indicative range: ₹1,200–₹3,500</div></div></div>
+<div class="item"><div class="item-icon">🧤</div><div><h3>Premium / match gloves</h3><p>Higher-end palm latex and construction may offer more grip, but soft palms can still wear quickly and need careful maintenance.</p><div class="price">Indicative range: ₹3,500–₹10,000+</div></div></div>
+<h2 style="margin-top:30px">Glove care: make them last longer</h2>
+<div class="spec-grid">
+<div class="spec"><strong>Before play</strong><span>Lightly dampen the palms only if the manufacturer recommends it. Avoid letting the latex become soaked.</span></div>
+<div class="spec"><strong>After play</strong><span>Rinse gently with lukewarm water as directed. Do not use harsh detergent or machine-wash unless the maker explicitly allows it.</span></div>
+<div class="spec"><strong>Dry and store</strong><span>Air-dry away from direct sunlight, heaters and hot surfaces. Store fully dry and avoid keeping the palms pressed against rough items.</span></div>
+</div>
+<div class="note"><b>Beginner tip:</b> Prioritise a comfortable fit and a glove suited to your pitch. Finger-spine technology and expensive match latex are not compulsory for every goalkeeper.</div>
+</section>
+
+<section id="apparel" class="content-section">
+<div class="section-top"><span class="section-index">05 · Football clothing</span><a class="back-top" href="#top">↑ Back to top</a></div>
+<div class="kicker">Apparel guide / 05</div><h1>Jerseys, shorts & socks</h1>
+<p class="lead">Football clothing should let you move freely, manage sweat and stay comfortable through training. Choose practical fit and fabric before chasing a particular club design.</p>
+<div class="product-row"><div class="product-thumb">👕</div><div><h3>Football jerseys</h3><p>Most performance jerseys use lightweight synthetic fabrics such as polyester. Fan/replica versions are generally made for supporters; authentic/player versions are usually lighter and more performance-focused. Check seller authenticity and sizing.</p><div class="price">Budget: ₹300–₹800 · Branded replica: ₹800–₹2,500 · Authentic/player: ₹4,000–₹10,000+</div></div></div>
+<div class="product-row"><div class="product-thumb">🩳</div><div><h3>Football shorts</h3><p>Look for a comfortable waistband, breathable fabric and enough room for running and stretching. Avoid pockets or details that interfere with play.</p><div class="price">Indicative range: ₹300–₹1,500</div></div></div>
+<div class="product-row"><div class="product-thumb">🧦</div><div><h3>Football socks</h3><p>Long socks hold shin guards in place. They should stay up without cutting into your leg. Grip socks add textured areas inside the sock to reduce foot movement inside the boot, but are optional.</p><div class="price">Regular socks: ₹150–₹800 · Grip socks: ₹300–₹1,500</div></div></div>
+<div class="product-row"><div class="product-thumb">🏃</div><div><h3>Base layers / compression tops</h3><p>Close-fitting tops or leggings can add warmth and help manage sweat. Choose a comfortable size that does not restrict breathing or movement.</p><div class="price">Indicative range: ₹500–₹2,000</div></div></div>
+<div class="product-row"><div class="product-thumb">🧥</div><div><h3>Training jackets and tracksuits</h3><p>Useful for warm-ups, travel and cooler weather. Lightweight breathable layers are more versatile than very heavy clothing for active sessions.</p><div class="price">Indicative range: ₹1,000–₹4,000</div></div></div>
+<div class="note"><b>Care:</b> Follow the garment label, wash after heavy sessions, turn printed jerseys inside out and avoid high heat on names, numbers and badges.</div>
+</section>
+
+<section id="accessories" class="content-section">
+<div class="section-top"><span class="section-index">06 · Training essentials</span><a class="back-top" href="#top">↑ Back to top</a></div>
+<div class="kicker">Accessories guide / 06</div><h1>Training accessories & essentials</h1>
+<p class="lead">You do not need every accessory to become a better player. Start with the basics, then add equipment that supports the sessions you actually do.</p>
+<div class="product-row"><div class="product-thumb">📍</div><div><h3>Training cones</h3><p>Useful for dribbling lanes, turning drills and marking small playing areas. Flexible cones are easy to carry.</p><div class="price">Indicative set price: ₹100–₹500</div></div></div>
+<div class="product-row"><div class="product-thumb">🦺</div><div><h3>Training bibs / pinnies</h3><p>Help split players into teams during practice. Choose bright colors and a size that fits over a jersey.</p><div class="price">Indicative set price: ₹300–₹1,000</div></div></div>
+<div class="product-row"><div class="product-thumb">🪜</div><div><h3>Agility ladder</h3><p>Can be used for coordination and footwork patterns. It is an optional training aid, not a replacement for ball work.</p><div class="price">Indicative range: ₹400–₹1,200</div></div></div>
+<div class="product-row"><div class="product-thumb">🚧</div><div><h3>Mini hurdles</h3><p>Small obstacles for supervised movement and coordination drills. Use on a clear, even surface.</p><div class="price">Indicative set price: ₹300–₹1,000</div></div></div>
+<div class="product-row"><div class="product-thumb">🛠️</div><div><h3>Ball pump and needle</h3><p>Choose a compatible pump and needle. Inflate to the pressure printed near the ball's valve; do not guess or overinflate.</p><div class="price">Pump: ₹150–₹500 · Pressure gauge: ₹250–₹800</div></div></div>
+<div class="product-row"><div class="product-thumb">🎒</div><div><h3>Ball bag, duffel and boot bag</h3><p>A ball bag helps carry training balls; a duffel keeps clothing and accessories together; a separate boot bag helps keep mud away from clean kit.</p><div class="price">Ball bag: ₹300–₹1,000 · Duffel: ₹500–₹2,000 · Boot bag: ₹200–₹700</div></div></div>
+<div class="product-row"><div class="product-thumb">💧</div><div><h3>Water bottle</h3><p>Bring water to training and take regular breaks. A leak-resistant reusable bottle is usually practical.</p><div class="price">Indicative range: ₹150–₹600</div></div></div>
+<div class="product-row"><div class="product-thumb">🩹</div><div><h3>Ankle tape and basic first-aid kit</h3><p>Keep basic first-aid supplies available with a responsible coach or adult. Tape should not be used to hide pain or continue through an injury.</p><div class="price">Tape: ₹100–₹300 · Basic kit: varies by contents</div></div></div>
+<div class="product-row"><div class="product-thumb">🎽</div><div><h3>Captain's armband</h3><p>A simple band used to identify the team captain. It is optional and does not affect performance.</p><div class="price">Indicative range: ₹100–₹300</div></div></div>
+<div class="product-row"><div class="product-thumb">🥅</div><div><h3>Goalkeeper extra clothing</h3><p>Keepers may use padded jerseys, shorts or trousers, plus optional knee or elbow padding depending on the surface and comfort.</p><div class="price">Prices vary widely by type and brand</div></div></div>
+<div class="note"><b>Essentials checklist:</b> Boots suited to the pitch, ball, shin guards, long socks, comfortable kit and water. Goalkeepers add gloves. Cones, ladders and premium accessories are optional.</div>
+</section>
+
+<section id="playstyles" class="content-section"><div class="section-top"><span class="section-index">07 · Player guide</span><a class="back-top" href="#top">↑ Back to top</a></div><div class="kicker">Player guide / 07</div><h1>Playing styles</h1><p class="lead">Your role and playing style can influence what kind of boots and gear feel comfortable. These are simple tendencies, not strict rules.</p>
+<div class="grid">
+<div class="card"><div class="card-icon">⚡</div><h3>Speedster</h3><p>Relies on acceleration and runs into space. Often prefers a lightweight, secure-fitting boot.</p></div>
+<div class="card"><div class="card-icon">🎯</div><h3>Playmaker</h3><p>Focuses on passing, scanning and creating chances. Comfort and consistent touch matter.</p></div>
+<div class="card"><div class="card-icon">🪄</div><h3>Dribbler</h3><p>Uses close control and quick changes of direction. A secure fit and confidence on the surface help.</p></div>
+<div class="card"><div class="card-icon">💥</div><h3>Power shooter</h3><p>Looks for strong strikes and long passes. Prioritise fit and stable contact over marketing claims.</p></div>
+<div class="card"><div class="card-icon">🧱</div><h3>Defender</h3><p>Values stability, comfort and dependable traction for tackles, turns and clearances.</p></div>
+<div class="card"><div class="card-icon">🧤</div><h3>Goalkeeper</h3><p>Needs secure footing for quick set positions and lateral movement; gloves are a separate gear category.</p></div>
+<div class="card"><div class="card-icon">🔄</div><h3>All-rounder</h3><p>Does a bit of everything. A comfortable, versatile boot suited to the pitch is a sensible choice.</p></div>
+</div>
+<div class="section-head"><div class="kicker">Build your game</div><h2>Gear is support — not a shortcut</h2></div>
+<div class="spec-grid">
+<div class="spec"><strong>Train the basics</strong><span>First touch, passing, scanning and movement help every position.</span></div>
+<div class="spec"><strong>Choose for the pitch</strong><span>Good traction and a comfortable fit matter more than a boot being labelled for a certain position.</span></div>
+<div class="spec"><strong>Stay adaptable</strong><span>Players often switch roles. Learn more than one skill set and choose versatile gear when needed.</span></div>
+</div>
+<div class="note">Boot choice should be based first on playing surface, fit and comfort — not just your position or a player's signature model.</div></section><section id="gear-checklist" class="content-section"><div class="section-top"><span class="section-index">07 · Quick checklist</span><a class="back-top" href="#top">↑ Back to top</a></div><h2>Your basic football kit</h2><div class="spec-grid"><div class="spec"><strong>Every outfield player</strong><span>Boots for the surface, shin guards, long socks, comfortable jersey and shorts, and water.</span></div><div class="spec"><strong>Goalkeeper</strong><span>All basic kit plus goalkeeper gloves. Optional padded clothing depends on the surface and preference.</span></div><div class="spec"><strong>For team training</strong><span>Ball, pump, cones and bibs can help a group session. Add other equipment only when needed.</span></div></div><p class="source">All prices throughout this guide are approximate India-market estimates, not live quotes. They can change by seller, size, model, stock and offer. Confirm current details before purchase.</p></section><section class="quote-section">
+<div class="quote-mark">“</div>
+<blockquote>Every pass builds belief. Every goal fuels passion. Indian football starts with you.</blockquote>
+<p>Play with heart. Learn every day. Build your confidence on the pitch.</p>
+<span class="quote-credit">FOOTBALL MANIA · THE GAME IS OURS</span>
+</section></main><footer>© 2026 Football Mania · Football gear, made easier. ⚽</footer><script>
+document.querySelectorAll('nav a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{
+ document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));
+ link.classList.add('active');
+}));
+const sections=[...document.querySelectorAll('main section[id]')];
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting) document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));
+ }),{rootMargin:'-25% 0px -65% 0px'});
+ sections.forEach(section=>observer.observe(section));
+}
+
+/* Single-document, multi-interface navigation */
+(function(){
+  const main = document.querySelector('main');
+  const allSections = [...main.querySelectorAll(':scope > section[id]')];
+  const firstSection = allSections[0];
+  if (!firstSection) return;
+
+  const home = document.createElement('div');
+  home.id = 'home-view';
+  home.className = 'view-panel';
+  const nodes = [...main.children];
+  for (const node of nodes) {
+    if (node === firstSection) break;
+    home.appendChild(node);
+  }
+  main.insertBefore(home, firstSection);
+
+  const views = new Map();
+  allSections.forEach(section => {
+    section.classList.add('view-panel');
+    section.hidden = true;
+    views.set(section.id, section);
+    const top = section.querySelector('.section-top');
+    if (top && !top.querySelector('.view-back')) {
+      const back = document.createElement('a');
+      back.href = '#home';
+      back.className = 'back-top view-back';
+      back.textContent = '← Back to home';
+      back.addEventListener('click', e => { e.preventDefault(); showView('home'); });
+      top.appendChild(back);
+    }
+  });
+
+  function showView(id) {
+    const target = id === 'home' ? home : views.get(id);
+    if (!target) return;
+    home.hidden = target !== home;
+    views.forEach((section, key) => { section.hidden = section !== target; });
+    document.querySelectorAll('nav a').forEach(a => {
+      a.classList.toggle('active', a.dataset.view === id);
+    });
+    window.scrollTo({top:0, behavior:'smooth'});
+    document.title = id === 'home' ? 'Football Mania | Know Your Gear' :
+      'Football Mania | ' + (target.querySelector('h1')?.textContent || 'Gear Guide');
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const id = link.getAttribute('href').slice(1);
+    if (id === 'top' || id === 'home') {
+      link.addEventListener('click', e => { e.preventDefault(); showView('home'); });
+    } else if (views.has(id)) {
+      link.dataset.view = id;
+      link.addEventListener('click', e => { e.preventDefault(); showView(id); });
+    }
+  });
+  document.querySelectorAll('nav a').forEach(link => {
+    const id = link.getAttribute('href').slice(1);
+    link.dataset.view = id === 'top' ? 'home' : id;
+  });
+  showView('home');
+})();
+
+</script></body></html>
